@@ -3,10 +3,13 @@ ___
 # About my Skyblock Map -
 My Skyblock map adds more items, like generators. It uses a datapack.
 
-Wiki Pages -
-Items -
-Blocks -
-Mechanisms -
+## Wiki Pages -
+
+### Items -
+
+### Blocks -
+
+### Mechanisms -
 
 ___
 #Credits -
